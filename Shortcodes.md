@@ -6,4 +6,4 @@ Will print the converted amount of one currency into another, according to value
 
 **`[currency_symbol currency="{currency}"]`**
 
-Will print the currency symbol according to currency code specified. For example: [currency_symbol currency="JPY"] (Japanese Yen) will print &#165; which will render as ¥.
+Will print the currency symbol according to currency code specified. For example: `[currency_symbol currency="JPY"]`  (Japanese Yen) will print &#165; which will render as ¥.
