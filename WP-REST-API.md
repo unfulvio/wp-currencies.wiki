@@ -6,7 +6,7 @@ If you use [WP API](http://wp-api.org/), WP Currencies will automatically regist
 
 * `/currencies/rates?currency={currency_code}` will respond with currency exchange rates with given base currency code. For example: `[...]/currencies/rates?currency=EUR` will give exchange rates for the Euro.
 
-#### Disable the API
+##### Disable the API
 
 If you don't wish to use this feature, you can deactivate it by returning `false` to  `wp_currencies_enable_api_support`. For example:
 
