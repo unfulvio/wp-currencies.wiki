@@ -1,4 +1,4 @@
-### WP Currencies documentation.
+### WP Currencies documentation
 
 WP Currencies is a [WordPress](http://www.wordpress.org) plugin that imports and periodically updates a complete set of World currencies and their exchange rates from [openexchangerates.org](https://openexchangerates.org) to WordPress database for later retrieval and use.
 
