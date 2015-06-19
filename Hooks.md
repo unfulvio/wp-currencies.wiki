@@ -18,3 +18,6 @@ When WP Currencies is deactivated.
 
 #####`wp_currencies_loaded`
 When WP Currencies is loaded.
+
+#####`wp_currencies_update`
+When WP Currencies has updated the rates.
