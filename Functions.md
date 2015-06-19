@@ -23,7 +23,7 @@ For example `get_currency( 'CHF' )` will return array data for the Swiss Franc.
 
 #####`format_currency( $amount, $currency_code, $symbol )`
 
->Formats a given `$amount` (`integer` or `float`) using the currency data for the currency specified by the `$currency_code` argument and returns the amount with the currency symbol as a string. For example `format_currency( 1025.982, 'USD' )` will return `$1,025.98`. Pass `$symbol` to `false` if you don't want the currency symbol to appear in the output, but just format the amount with separators and decimals.
+>Formats a given `$amount` (`integer` or `float`) using the currency data for the currency specified by the `$currency_code` argument and returns the amount with the currency symbol as a string. For example `format_currency( 1025.982, 'USD' )` will return `(string) $1,025.98`. Pass `$symbol` to `false` if you don't want the currency symbol to appear in the output, but just format the amount with separators and decimals.
 
 #####`currency_exists( $currency_code )`
 
