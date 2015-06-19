@@ -24,6 +24,6 @@ Given a currency code as function argument, will return currency data for the sp
 
 Formats a given `$amount` (`integer` or `float`) using the currency data for the currency specified by the `$currency_code` argument and returns the amount with the currency symbol as a string. For example: `format_currency( 1025.980, 'USD' )` will return `1,025.98 $`. Pass `$symbol` to false if you don't want the currency symbol to appear in the output, but just format the amount with separators and decimals.
 
-#####`currency_exists( $currency_code )`
+* #####`currency_exists( $currency_code )`
 
 You can use this helper function to check if a currency (as a 3-letter ISO code) is supported by WP Currencies.
