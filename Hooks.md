@@ -20,4 +20,4 @@ WP Currencies comes with some hooks for you can use to alter some of the plugin'
 > When WP Currencies is loaded.
 
 #####`wp_currencies_update`
-> When WP Currencies has triggered a currency data and rates update (does not imply that an update occurred).
+> When WP Currencies has triggered a currency data and rates update (does not imply that the currencies update was successful).
