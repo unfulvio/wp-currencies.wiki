@@ -1,6 +1,6 @@
 # Installation
 
-Although WordPress runs on PHP 5.2.8, WP Currencies requires PHP 5.4.0.
+Although WordPress supports PHP 5.2.8 as minimum required version, WP Currencies requires PHP version 5.4.0.
 [You should not run versions of PHP that old anyway](http://www.wpupdatephp.com/). 
 
 #### Requirements
