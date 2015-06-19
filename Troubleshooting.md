@@ -1,14 +1,14 @@
 The following is a small troubleshooting FAQ for common issues in WP Currencies. If you can't solve your issue by reading this FAQ and the rest of the documentation, you can try opening a ticket describing your problem accurately and pasting any error message you may have encountered.
 
-#### I've installed WP Currencies but I don't see anything
+##### I've installed WP Currencies but I don't see anything
 
 WP Currencies doesn't offer much WYSIWYG bling aside from its configuration panel in the WordPress dashboard. It's a toolkit, check this wiki for the functions and extensions it provides.
 
-#### My API key disappeared and WP Currencies didn't update my rates
+##### My API key disappeared and WP Currencies didn't update my rates
 
 If you have deactivated your plugin after having entered an API key previously, keep in mind that as a safety feature WP Currencies deletes the saved API key and you'll have to set it again in the plugin's settings page. 
 
-#### I've entered my openexchangerates.org API key but currencies aren't updating
+##### I've entered my openexchangerates.org API key but currencies aren't updating
 
 If the key is valid, you could check if [`cron`](https://en.wikipedia.org/wiki/Cron) is working properly in your installation. Some host may put some limitations on `cron` jobs. 
 
