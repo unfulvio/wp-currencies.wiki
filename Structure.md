@@ -4,7 +4,7 @@ Once installed and when activated WP Currencies will create a database table in 
 
 The schema of WP Currencies has four columns:
 
-* `currency_code`: an ISO 4217 code (eg. USD, GBP, EUR...)
+* `currency_code`: an [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) 3-letters code (eg. USD, GBP, EUR...)
 * `currency_rate`: the exchange rate assuming the US Dollar as base currency
 * `currency_data`: currency meta in json format
 * `timestamp`: marking the time when the last update occurred 
