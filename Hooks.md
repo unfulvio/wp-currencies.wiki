@@ -24,3 +24,6 @@ WP Currencies comes with some [hooks](http://codex.wordpress.org/Plugin_API/Hook
 
 #####`wp_currencies_updated`
 > When WP Currencies has triggered a currency data and rates update (does not imply that the currencies update was successful). This action also passes three arguments: `$old_rates`, `$new_rates`, as well as the current time as Unix timestamp - which you can use in your function (for example to compare changes).
+
+#####`wp_currencies_rescheduled_update`
+> When settings options are changed and an update cron job is rescheduled. This hook also passes the current time when the rescheduling was triggered and the new interval set as arguments.
