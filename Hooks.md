@@ -19,5 +19,8 @@ WP Currencies comes with some [hooks](http://codex.wordpress.org/Plugin_API/Hook
 #####`wp_currencies_loaded`
 > When WP Currencies is loaded.
 
-#####`wp_currencies_update`
-> When WP Currencies has triggered a currency data and rates update (does not imply that the currencies update was successful).
+#####`wp_currencies_before_update`
+> Just before firing an update. The action will also pass an argument with the current time when the action was fired as Unix timestamp.
+
+#####`wp_currencies_updated`
+> When WP Currencies has triggered a currency data and rates update (does not imply that the currencies update was successful). This action also passes three arguments: `$old_rates`, `$new_rates`, as well as the current time as Unix timestamp - which you can use in your function (for example to compare changes).
