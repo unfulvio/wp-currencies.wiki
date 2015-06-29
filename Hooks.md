@@ -1,4 +1,4 @@
-WP Currencies comes with some [hooks](http://codex.wordpress.org/Plugin_API/Hooks) which you can use to alter some of the plugin's functions.
+WP Currencies comes with some [hooks](http://codex.wordpress.org/Plugin_API/Hooks) which you can use to alter some of the plugin's functions and behaviour (filters) or trigger your own events (actions).
 
 ### Filters
 
