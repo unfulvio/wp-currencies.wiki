@@ -10,9 +10,9 @@ If you have deactivated your plugin after having entered an API key previously, 
 
 ##### I've entered my openexchangerates.org API key but currencies aren't updating
 
-If the key is valid, you could check if [`cron`](https://en.wikipedia.org/wiki/Cron) is working properly in your installation. Some host may put some limitations on `cron` jobs. 
+If the key is valid, you could check if `wp cron` is working properly in your installation. Some host may put some limitations on `wp cron` jobs. 
 
-First, you can check if [`cron` is disabled by WordPress](https://codex.wordpress.org/Editing_wp-config.php#Disable_Cron_and_Cron_Timeout). If in your `wp-config.php` file you see this line:
+First, you can check if [`wp cron` is disabled by WordPress](https://codex.wordpress.org/Editing_wp-config.php#Disable_Cron_and_Cron_Timeout). If in your `wp-config.php` file you see this line:
 
      define( 'DISABLE_WP_CRON', true );
 
