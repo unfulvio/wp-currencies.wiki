@@ -28,4 +28,4 @@ If neither of these cases apply, you could also try using the [alternative `cron
 
     define( 'ALTERNATE_WP_CRON', true );
 
-Try to deactivate and reactivate the plugin (**remember to re-enter your API key as well** when deactivating and reactivating the plugin). You can check if a `cron` task was scheduled by using a third party plugin, for example [Crontrol](https://wordpress.org/plugins/wp-crontrol/) or others.
+Try to deactivate and reactivate the plugin (**remember to re-enter your API key as well** when deactivating and reactivating the plugin). You can check if a `wp cron` task was correctly scheduled by using a third party plugin, for example [Crontrol](https://wordpress.org/plugins/wp-crontrol/) or others.
