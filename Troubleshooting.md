@@ -26,18 +26,18 @@ If the key is valid, you could check if `wp cron` is working properly in your in
 
 4. You can check if [`wp cron` is disabled by WordPress](https://codex.wordpress.org/Editing_wp-config.php#Disable_Cron_and_Cron_Timeout). If in your `wp-config.php` file you see this line:
 
-    define( 'DISABLE_WP_CRON', true );
+    `define( 'DISABLE_WP_CRON', true );`
 
 You should change `true` to `false` or remove the line altogether.
 
 5. If you see instead a line like this:
 
-    define( 'WP_CRON_LOCK_TIMEOUT', 60 );
+   `define( 'WP_CRON_LOCK_TIMEOUT', 60 );`
 
 Perhaps you can extend the timeout (in seconds) or delete the line. (In the example above is set to 60 but on a healthy host it shouldn't take so much for WP Currencies to do its job).
 
 6. If neither of these cases apply, you could also try using the [alternative `cron` setting](https://codex.wordpress.org/Editing_wp-config.php#Alternative_Cron) by adding to your `wp-config.php` this line:
 
-    define( 'ALTERNATE_WP_CRON', true );
+    `define( 'ALTERNATE_WP_CRON', true );`
 
 7. As a last tentative, try to deactivate, delete, reinstall and reactivate the plugin (**remember you'll have to re-enter your API key as well**). 
