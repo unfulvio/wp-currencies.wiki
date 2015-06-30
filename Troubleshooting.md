@@ -26,7 +26,7 @@ If the key is valid, you could check if `wp cron` is working properly in your in
 
 4. You can check if [`wp cron` is disabled by WordPress](https://codex.wordpress.org/Editing_wp-config.php#Disable_Cron_and_Cron_Timeout). If in your `wp-config.php` file you see this line:
 
-     define( 'DISABLE_WP_CRON', true );
+    define( 'DISABLE_WP_CRON', true );
 
 You should change `true` to `false` or remove the line altogether.
 
